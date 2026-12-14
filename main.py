@@ -14,6 +14,7 @@ print("Email loaded:", bool(my_email))
 print("Password loaded:", bool(my_password))
 
 with open("quotes.txt", "r", encoding="utf-8") as quotes:
+    # HTML Unescape the text
     quote = choice(html.unescape(quotes.readlines()))
 
 quote_array = quote.split('”– ')
