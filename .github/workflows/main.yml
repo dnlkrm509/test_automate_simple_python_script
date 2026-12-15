@@ -4,7 +4,6 @@ name: Daily Motivation Email
 on:
   schedule:
   - cron: '59 8 * * *'  # Winter (GMT)
-  - cron: '59 7 * * *'  # Summer (BST)
   # Allows you to run it manually too
   workflow_dispatch:
 
